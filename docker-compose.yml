@@ -1,0 +1,27 @@
+services:
+  # Flask Backend Service
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./backend/uploads:/app/uploads
+    environment:
+      MONGO_URI: "mongodb://mongo_db:27017/tumordb"
+      SECRET_KEY: "my_super_secret_key"
+      JWT_SECRET_KEY: "my_super_secret_jwt_key"
+    depends_on:
+      - mongo_db
+    restart: always
+
+  # MongoDB Service
+  mongo_db:
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    restart: always
+
+volumes:
+  mongo-data:

@@ -1,0 +1,32 @@
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.vite/
+frontend/.gitignore
+
+# Python / Flask
+backend/__pycache__/
+backend/*.pyc
+backend/instance/
+backend/.env
+backend/venv/
+backend/env/
+backend/uploads/
+backend/model/
+
+# System / IDE
+*.log
+*.sqlite3
+.DS_Store
+.vscode/
+.idea/
+
+# Docker
+*.pid
+*.db
+.env
+dockercom
+
+# Ignore extra Docker compose file
+docker-compose.mongo.yml

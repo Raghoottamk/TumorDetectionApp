@@ -1,0 +1,12 @@
+Flask
+flask-cors
+flask-pymongo
+flask-bcrypt
+flask-jwt-extended
+gunicorn
+tensorflow==2.19.0
+keras==3.10.0
+h5py
+Pillow
+numpy
+python-dotenv
